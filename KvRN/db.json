@@ -1,0 +1,281 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Đào Hoàng Anh",
+      "email": "dha@gmail.com",
+      "phone": "0900000000",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "User Demo",
+      "email": "demo@gmail.com",
+      "phone": "0911111111",
+      "password": "abcdef"
+    },
+    {
+      "email": "hanksdao@gmail.com",
+      "id": "0",
+      "name": "Hanks Dao",
+      "password": "123456",
+      "phone": "0344198060"
+    },
+    {
+      "id": "3",
+      "email": "had@gmail.com",
+      "name": "dhfhfhgf",
+      "password": "123456",
+      "phone": "0123456789"
+    },
+    {
+      "email": "dqn@gmail.com",
+      "id": "35c021f8-a6ff-493d-8bc8-6a43a0366afb",
+      "name": "DCB",
+      "password": "123456",
+      "phone": "0988342011"
+    },
+    {
+      "id": "0b37",
+      "name": "ltv",
+      "email": "ltv@gmail.com",
+      "phone": "0987654321",
+      "password": "123456"
+    },
+    {
+      "id": "bf99",
+      "name": "adad",
+      "email": "dadad@gmail.com",
+      "phone": "123123",
+      "password": "123456"
+    },
+    {
+      "id": "a50e",
+      "name": "adasd",
+      "email": "add@gmail.com",
+      "phone": "123456789",
+      "password": "123456"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Áo thun basic",
+      "image": "https://city89.com/wp-content/uploads/2023/04/bs-0024-mockup-bkack-front.jpg",
+      "price": 199000,
+      "size": "M",
+      "origin": "Việt Nam",
+      "status": "còn hàng",
+      "category": "quần áo"
+    },
+    {
+      "category": "giày dép",
+      "id": "2",
+      "image": "https://drake.vn/image/catalog/H%C3%ACnh%20content/gi%C3%A0y%20sneaker%20tr%E1%BA%AFng%20Vans%20Old%20Skool%20classic/giay-sneaker-trang-vans-old-skool-classic-1.jpg",
+      "name": "Giày sneaker trắng",
+      "origin": "Trung Quốc",
+      "price": 499000,
+      "size": "42",
+      "status": "Còn hàng"
+    },
+    {
+      "id": "3",
+      "name": "Quần jean slimfit",
+      "image": "https://4men.com.vn/images/thumbs/2019/08/quan-jean-slimfit-xanh-bien-qj1653-14633-slide-products-5d64ff79d9e5f.JPG",
+      "price": 299000,
+      "size": "32",
+      "origin": "Việt Nam",
+      "status": "còn hàng",
+      "category": "quần áo"
+    },
+    {
+      "category": "phụ kiện",
+      "id": "4",
+      "image": "https://zongvietnam.com/wp-content/uploads/2020/11/balo-laptop-vai-canvas-cao-cap-moyyi-b6-14-156-inch-7.jpg",
+      "name": "Balo canvas",
+      "origin": "Việt Nam",
+      "price": 159000,
+      "size": "free",
+      "status": "Còn hàng"
+    },
+    {
+      "category": "phụ kiện",
+      "id": "5",
+      "image": "https://file.hstatic.net/1000312752/file/d0aed713bf5753905c96c3c5805aa4ca3b5f5b852d180461d6bca6b38624078f777ed3_grande.jpg",
+      "name": "Nón lưỡi trai",
+      "origin": "Trung Quốc",
+      "price": 99000,
+      "size": "free",
+      "status": "còn hàng"
+    },
+    {
+      "category": "Thời trang",
+      "id": "45",
+      "image": "https://product.hstatic.net/200000018520/product/69_403328_3fe7ed429dbf4a63800c51e20b195c49_master.jpg",
+      "name": "Áo hai dây den",
+      "origin": "Việt Nam",
+      "price": 63000,
+      "size": "L",
+      "status": "Còn hàng"
+    },
+    {
+      "id": "12",
+      "category": "Thời trang",
+      "image": "https://cdn.kkfashion.vn/9935-large_default/quan-jeans-ong-suong-mau-den-qj-07.jpg",
+      "name": "Quần jeans ống rộng",
+      "origin": "Thái Lan",
+      "price": 300000,
+      "size": "XL",
+      "status": "Còn hàng"
+    }
+  ],
+  "cart": [
+    {
+      "id": "2b7b",
+      "productId": "3",
+      "quantity": 1,
+      "userId": "35c021f8-a6ff-493d-8bc8-6a43a0366afb"
+    },
+    {
+      "id": "27d0",
+      "productId": "2",
+      "quantity": 2,
+      "userId": "35c021f8-a6ff-493d-8bc8-6a43a0366afb"
+    },
+    {
+      "id": "5578",
+      "userId": "bf99",
+      "productId": "3",
+      "quantity": 2
+    }
+  ],
+  "orders": [
+    {
+      "customerEmail": "hanksdao@gmail.com",
+      "customerName": "Hanks Dao",
+      "customerPhone": "0344198060",
+      "date": "2025-12-05 14:01:09",
+      "id": "sv9IUUS9jcEzdn",
+      "items": [
+        {
+          "price": 300000,
+          "productId": "12",
+          "quantity": 1
+        },
+        {
+          "price": 63000,
+          "productId": "45",
+          "quantity": 1
+        }
+      ],
+      "status": "đã nhận hàng",
+      "totalPrice": 363000,
+      "userId": "0"
+    },
+    {
+      "customerEmail": "dha@gmail.com",
+      "customerName": "Đào Hoàng Anh",
+      "customerPhone": "0900000000",
+      "date": "2025-12-05 14:05:27",
+      "id": "5H114ZTjKpRH07",
+      "items": [
+        {
+          "price": 499000,
+          "productId": "2",
+          "quantity": 1
+        },
+        {
+          "price": 99000,
+          "productId": "5",
+          "quantity": 2
+        }
+      ],
+      "status": "đã hủy",
+      "totalPrice": 697000,
+      "userId": "1"
+    },
+    {
+      "customerEmail": "had@gmail.com",
+      "customerName": "dhfhfhgf",
+      "customerPhone": "0123456789",
+      "date": "2025-12-06 02:56:00",
+      "id": "gmmkMC8BaLHaB3",
+      "items": [
+        {
+          "price": 199000,
+          "productId": "1",
+          "quantity": 4
+        },
+        {
+          "price": 299000,
+          "productId": "3",
+          "quantity": 2
+        },
+        {
+          "price": 99000,
+          "productId": "5",
+          "quantity": 1
+        }
+      ],
+      "status": "đã hủy",
+      "totalPrice": 1493000,
+      "userId": "3"
+    },
+    {
+      "id": "1ef9",
+      "customerName": "Hanks Dao",
+      "customerEmail": "hanksdao@gmail.com",
+      "customerPhone": "0344198060",
+      "items": [
+        {
+          "productId": "5",
+          "quantity": 1,
+          "price": 99000
+        }
+      ],
+      "totalPrice": 99000,
+      "status": "đã hủy",
+      "date": "2025-12-07 10:58:24",
+      "userId": "0"
+    },
+    {
+      "id": "3ec0",
+      "customerName": "Hanks Dao",
+      "customerEmail": "hanksdao@gmail.com",
+      "customerPhone": "0344198060",
+      "items": [
+        {
+          "productId": "5",
+          "quantity": 1,
+          "price": 99000
+        }
+      ],
+      "totalPrice": 99000,
+      "status": "đã xác nhận",
+      "date": "2025-12-09 00:57:16",
+      "userId": "0"
+    },
+    {
+      "id": "a7bd",
+      "customerName": "adasd",
+      "customerEmail": "add@gmail.com",
+      "customerPhone": "123456789",
+      "items": [
+        {
+          "productId": "5",
+          "quantity": 1,
+          "price": 99000
+        },
+        {
+          "productId": "3",
+          "quantity": 4,
+          "price": 299000
+        }
+      ],
+      "totalPrice": 1295000,
+      "status": "đang giao hàng",
+      "date": "2025-12-09 00:59:48",
+      "userId": "a50e"
+    }
+  ]
+}
